@@ -278,6 +278,11 @@ html[lang="en"] .hero h1 .hl{font-style:italic}
 .spec-table tr:last-child td{border-bottom:0}
 .spec-table td:first-child{font-weight:700;color:var(--ink)}
 .spec-table td.num{white-space:nowrap}
+.spec-table tbody tr[data-sku]{cursor:pointer}
+.spec-table tbody tr[data-sku] td{transition:background .15s ease}
+.spec-table tbody tr[data-sku]:hover td,.spec-table tbody tr[data-sku]:focus-visible td{background:rgba(179,135,63,.11)}
+.spec-table tbody tr[data-sku]:hover td:first-child,.spec-table tbody tr[data-sku]:focus-visible td:first-child{color:var(--gold-3)}
+.spec-table tbody tr[data-sku]:focus-visible{outline:2px solid var(--gold);outline-offset:-2px}
 .note-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:10px 26px}
 .note-list li{display:flex;gap:10px;font-size:13.5px;line-height:1.65;color:var(--text)}
 .note-list li::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--gold);margin-top:8px;flex:0 0 auto}
@@ -750,16 +755,16 @@ html[lang="en"] .hero h1 .hl{font-style:italic}
           <tr><th data-i18n="spec.th1">제품</th><th data-i18n="spec.th2">중량</th><th data-i18n="spec.th3">박스 입수</th><th data-i18n="spec.th4">포장 · 특징</th></tr>
         </thead>
         <tbody>
-        <tr><td data-i18n="salt.p1.name">3년 숙성 천일염 (광목) 1 kg</td><td class="num">1 kg</td><td class="num" data-i18n="salt.p1.box">12개 / 박스</td><td data-i18n="spec.r1.note">전통 광목 보자기 선물 포장</td></tr>
-        <tr><td data-i18n="salt.p2.name">3년 숙성 천일염 (광목) 3 kg</td><td class="num">3 kg</td><td class="num" data-i18n="salt.p2.box">5개 / 박스</td><td data-i18n="spec.r2.note">전통 광목 보자기 선물 포장 · 선물·도매용 대용량</td></tr>
-        <tr><td data-i18n="salt.p3.name">함초소금 450 g</td><td class="num">450 g</td><td class="num" data-i18n="salt.p3.box">20개 / 박스</td><td data-i18n="spec.r3.note">함초 추출물을 입힌 가는 소금</td></tr>
-        <tr><td data-i18n="salt.p4.name">다시마소금 450 g</td><td class="num">450 g</td><td class="num" data-i18n="salt.p4.box">20개 / 박스</td><td data-i18n="spec.r4.note">국산 다시마 추출물을 입힌 가는 소금</td></tr>
-        <tr><td data-i18n="salt.p5.name">함초굵은소금 1 kg</td><td class="num">1 kg</td><td class="num" data-i18n="salt.p5.box">12개 / 박스</td><td data-i18n="spec.r5.note">굵은 입자 · 절임·젓갈·구이용</td></tr>
-        <tr><td data-i18n="salt.p6.name">대나무구운죽염 300 g</td><td class="num">300 g</td><td class="num" data-i18n="salt.p6.box">20개 / 박스</td><td data-i18n="spec.r6.note">3년 이상 묵힌 대나무통에 넣어 두 번 구운 전통 죽염</td></tr>
-        <tr><td data-i18n="salt.p7.name">가는천일염 200 g</td><td class="num">200 g</td><td class="num" data-i18n="salt.p7.box">30개 / 박스</td><td data-i18n="spec.r7.note">매일 쓰는 식탁용 고운 천일염</td></tr>
-        <tr><td data-i18n="salt.p8.name">3년 묵은 천일염 200 g</td><td class="num">200 g</td><td class="num" data-i18n="salt.p8.box">30개 / 박스</td><td data-i18n="spec.r8.note">3년 이상 묵혀 간수를 뺀 고운 조리용 천일염</td></tr>
-        <tr><td data-i18n="salt.p9.name">토판천일염 200 g</td><td class="num">200 g</td><td class="num" data-i18n="salt.p9.box">30개 / 박스</td><td data-i18n="spec.r9.note">우수 천일염 인증 · 전통 토판에서 만든 천일염</td></tr>
-        <tr><td data-i18n="salt.p10.name">다시마소금 200 g</td><td class="num">200 g</td><td class="num" data-i18n="salt.p10.box">30개 / 박스</td><td data-i18n="spec.r10.note">다시마·톳 추출물을 더한 요리용 소금</td></tr>
+        <tr data-sku="1" tabindex="0" aria-haspopup="dialog"><td data-i18n="salt.p1.name">3년 숙성 천일염 (광목) 1 kg</td><td class="num">1 kg</td><td class="num" data-i18n="salt.p1.box">12개 / 박스</td><td data-i18n="spec.r1.note">전통 광목 보자기 선물 포장</td></tr>
+        <tr data-sku="2" tabindex="0" aria-haspopup="dialog"><td data-i18n="salt.p2.name">3년 숙성 천일염 (광목) 3 kg</td><td class="num">3 kg</td><td class="num" data-i18n="salt.p2.box">5개 / 박스</td><td data-i18n="spec.r2.note">전통 광목 보자기 선물 포장 · 선물·도매용 대용량</td></tr>
+        <tr data-sku="3" tabindex="0" aria-haspopup="dialog"><td data-i18n="salt.p3.name">함초소금 450 g</td><td class="num">450 g</td><td class="num" data-i18n="salt.p3.box">20개 / 박스</td><td data-i18n="spec.r3.note">함초 추출물을 입힌 가는 소금</td></tr>
+        <tr data-sku="4" tabindex="0" aria-haspopup="dialog"><td data-i18n="salt.p4.name">다시마소금 450 g</td><td class="num">450 g</td><td class="num" data-i18n="salt.p4.box">20개 / 박스</td><td data-i18n="spec.r4.note">국산 다시마 추출물을 입힌 가는 소금</td></tr>
+        <tr data-sku="5" tabindex="0" aria-haspopup="dialog"><td data-i18n="salt.p5.name">함초굵은소금 1 kg</td><td class="num">1 kg</td><td class="num" data-i18n="salt.p5.box">12개 / 박스</td><td data-i18n="spec.r5.note">굵은 입자 · 절임·젓갈·구이용</td></tr>
+        <tr data-sku="6" tabindex="0" aria-haspopup="dialog"><td data-i18n="salt.p6.name">대나무구운죽염 300 g</td><td class="num">300 g</td><td class="num" data-i18n="salt.p6.box">20개 / 박스</td><td data-i18n="spec.r6.note">3년 이상 묵힌 대나무통에 넣어 두 번 구운 전통 죽염</td></tr>
+        <tr data-sku="7" tabindex="0" aria-haspopup="dialog"><td data-i18n="salt.p7.name">가는천일염 200 g</td><td class="num">200 g</td><td class="num" data-i18n="salt.p7.box">30개 / 박스</td><td data-i18n="spec.r7.note">매일 쓰는 식탁용 고운 천일염</td></tr>
+        <tr data-sku="8" tabindex="0" aria-haspopup="dialog"><td data-i18n="salt.p8.name">3년 묵은 천일염 200 g</td><td class="num">200 g</td><td class="num" data-i18n="salt.p8.box">30개 / 박스</td><td data-i18n="spec.r8.note">3년 이상 묵혀 간수를 뺀 고운 조리용 천일염</td></tr>
+        <tr data-sku="9" tabindex="0" aria-haspopup="dialog"><td data-i18n="salt.p9.name">토판천일염 200 g</td><td class="num">200 g</td><td class="num" data-i18n="salt.p9.box">30개 / 박스</td><td data-i18n="spec.r9.note">우수 천일염 인증 · 전통 토판에서 만든 천일염</td></tr>
+        <tr data-sku="10" tabindex="0" aria-haspopup="dialog"><td data-i18n="salt.p10.name">다시마소금 200 g</td><td class="num">200 g</td><td class="num" data-i18n="salt.p10.box">30개 / 박스</td><td data-i18n="spec.r10.note">다시마·톳 추출물을 더한 요리용 소금</td></tr>
         </tbody>
       </table>
     </div>
@@ -1712,6 +1717,20 @@ html[lang="en"] .hero h1 .hl{font-style:italic}
           }
         });
       })(cards[j]);
+    }
+    // spec table rows -> modal
+    var specRows = document.querySelectorAll(".spec-table tbody tr[data-sku]");
+    for (var sr = 0; sr < specRows.length; sr++) {
+      (function (row) {
+        var sku = parseInt(row.getAttribute("data-sku"), 10);
+        row.addEventListener("click", function () { saltOpenModal(sku); });
+        row.addEventListener("keydown", function (ev) {
+          if (ev.key === "Enter" || ev.key === " " || ev.keyCode === 13 || ev.keyCode === 32) {
+            ev.preventDefault();
+            saltOpenModal(sku);
+          }
+        });
+      })(specRows[sr]);
     }
     // modal
     var closers = document.querySelectorAll("[data-pd-close]");
