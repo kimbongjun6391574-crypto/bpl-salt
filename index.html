@@ -1700,7 +1700,11 @@ body.has-qbar{padding-bottom:78px}
     var fqb = document.getElementById("floatQuote");
     if (fqb) { if (show) fqb.setAttribute("hidden", ""); else fqb.removeAttribute("hidden"); }
     var qbc = document.getElementById("qbarCount");
-    if (qbc) qbc.textContent = String(d["bar.count"] || "{n}").replace("{n}", String(a.length));
+    if (qbc) {
+      var cntTxt = String(d["bar.count"] || "{n}").replace("{n}", String(a.length));
+      if (a.length === 1 && state.lang === "en") cntTxt = cntTxt.replace(" items", " item");
+      qbc.textContent = cntTxt;
+    }
     var qbt = document.getElementById("qbarTotal");
     if (qbt) qbt.textContent = saltUsd(saltQuoteTotal());
   }
