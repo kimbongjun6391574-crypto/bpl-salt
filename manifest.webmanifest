@@ -1,0 +1,25 @@
+{
+  "name": "태평소금 수출 (BPL) — 섬들채 천일염",
+  "short_name": "태평소금 수출 (BPL)",
+  "description": "BPL 섬들채 태평소금 수출 — Korean sun-dried sea salt (Taepyeong Salt)",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b2c4a",
+  "theme_color": "#0f5583",
+  "icons": [
+    {
+      "src": "favicon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "favicon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
